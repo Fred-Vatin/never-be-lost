@@ -10,7 +10,7 @@
 			"changelog-sections": [
 				{
 					"type": "build",
-					"hidden": false,
+					"hidden": true,
 					"section": "🧰 Other"
 				},
 				{
@@ -20,7 +20,7 @@
 				},
 				{
 					"type": "chore",
-					"hidden": false,
+					"hidden": true,
 					"section": "🧰 Other"
 				},
 				{
@@ -85,7 +85,7 @@
 				},
 				{
 					"type": "test",
-					"hidden": false,
+					"hidden": true,
 					"section": "🧪 Tests"
 				}
 			]
@@ -93,5 +93,6 @@
 	},
 	"release-type": "node",
 	"separate-pull-requests": true,
+	"always-update": true,
 	"tag-separator": "@"
 }

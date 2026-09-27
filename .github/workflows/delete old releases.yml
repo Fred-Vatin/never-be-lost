@@ -33,7 +33,12 @@ jobs:
   delete:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - name: Starting log
+        run: |
+          echo "🐧 This job is running on a ${{ runner.os }} server hosted by GitHub!"
+          echo "🔎 The name of your branch is ${{ github.ref }} and your repository is ${{ github.repository }}."
+          echo "📰 This job is triggered by this event: ${{ github.event_name }}"
+      - uses: actions/checkout@v7
       - uses: Nats-ji/delete-old-releases@v1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -41,3 +46,4 @@ jobs:
           keep-old-minor-releases: ${{ inputs.keepMinor }}
           keep-old-minor-releases-count: ${{ inputs.minorCount }}
           keep-old-minor-releases-by: ${{ inputs.minorType }}
+      - run: echo "🍏 This job's status is ${{ job.status }}."

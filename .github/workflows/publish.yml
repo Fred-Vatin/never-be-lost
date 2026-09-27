@@ -1,26 +1,79 @@
-# https://github.com/HaaLeo/publish-vscode-extension
-name: publish extension to Marketplace
+name: Publish extension to Marketplace
 
-# it will publish when a release is published
 on:
   release:
     types:
       - published
   workflow_dispatch:
 
+# Autorise la génération du jeton OIDC pour Microsoft Entra ID
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v1
-        with:
-          node-version: 16
-      - run: npm ci
-      - name: Publish to Visual Studio Marketplace
-        uses: HaaLeo/publish-vscode-extension@v1
-        with:
-          pat: ${{ secrets.VSCE_PAT }}
-          registryUrl: https://marketplace.visualstudio.com
+      - name: Checkout code
+        uses: actions/checkout@v7
 
-      - run: echo "🍏 This job's status is ${{ job.status }}."
+      - name: System & Environment Debug Info
+        run: |
+          echo "==================== DEBUG RUNNER ===================="
+          echo "🐧 OS: ${{ runner.os }}"
+          echo "🔎 Branch / Ref: ${{ github.ref }}"
+          echo "📂 Repository: ${{ github.repository }}"
+          echo "📰 Trigger Event: ${{ github.event_name }}"
+          echo "👤 Triggered by: ${{ github.actor }}"
+          echo "SHA: ${{ github.sha }}"
+          echo "======================================================"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Print Node.js & Tooling Environment
+        run: |
+          echo "==================== DEBUG NODE ===================="
+          echo "Node version: $(node -v)"
+          echo "NPM version: $(npm -v)"
+          echo "Current directory: $(pwd)"
+          echo "===================================================="
+
+      - name: Install dependencies
+        run: |
+          echo "📦 Installing npm dependencies..."
+          npm ci
+
+      - name: Verify Workspace Files
+        run: |
+          echo "==================== DIRECTORY CONTENTS ===================="
+          ls -la
+          echo "============================================================"
+
+      # 1. Authentification Azure OIDC (Entra ID)
+      - name: Azure Login via OIDC
+        uses: azure/login@v3
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      # 2. Package et Publication directe sans PAT (avec logs verbeux)
+      - name: Package and Publish to Visual Studio Marketplace
+        run: |
+          echo "🚀 Starting extension packaging and publication..."
+          npx @vscode/vsce publish --azure-credential --verbose
+
+      # 3. Diagnostic complémentaire en cas d'échec
+      - name: Diagnostic on Failure
+        if: failure()
+        run: |
+          echo "❌ ==================== PUBLICATION FAILED ===================="
+          echo "Checking CLI version:"
+          npx @vscode/vsce --version
+          echo "Checking package.json basic validation:"
+          node -e "const pkg = require('./package.json'); console.log('Publisher:', pkg.publisher, '| Name:', pkg.name, '| Version:', pkg.version);"
+          echo "=============================================================="
