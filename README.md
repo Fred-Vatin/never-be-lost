@@ -2,9 +2,11 @@
 
 [Never be Lost](https://github.com/Fred-Vatin/never-be-lost) © 2023 by [Fred Vatin](https://github.com/Fred-Vatin) is licensed under [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1)
 
-Never be lost in the interface of VS Code. Always know where is the focus and each element while being elegant.
+Never be lost in the interface of VS Code. Always know where the focus and each element are, while remaining elegant.
 
 **Please rate the extension on the [marketplace](https://marketplace.visualstudio.com/items?itemName=Fred-Vatin.never-be-lost) if you like it. It will be greatly appreciated.**
+
+[![Install from marketplace](https://img.shields.io/badge/Install%20from%20marketplace-ffffff?style=for-the-badge&color=0080dc)](https://marketplace.visualstudio.com/items?itemName=Fred-Vatin.never-be-lost) [![BUY ME A COFFEE](https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-ffffff?logo=buymeacoffee&style=for-the-badge&color=710067&logoColor=ffe071)](https://github.com/sponsors/Fred-Vatin)
 
 ## Features
 
@@ -80,6 +82,12 @@ Help to fix bugs and to improve this theme. Post an [issue](https://github.com/F
 
 Pull requests are accepted.
 
+## OpenVSX
+
+I don’t want to create a public email address just to publish to [OpenVSX](https://open-vsx.org/). You are to create a fork and publish this extension there as long as you mention the original repo. Unless you create your own theme based on this one of course.
+
 ## Support me
 
-If you like my work, you can offer me a coffee or sponsor me [here](https://github.com/sponsors/Fred-Vatin).
+If you like my work, you can offer me a coffee or sponsor me.
+
+[![Install from marketplace](https://img.shields.io/badge/Install%20from%20marketplace-ffffff?style=for-the-badge&color=0080dc)](https://marketplace.visualstudio.com/items?itemName=Fred-Vatin.never-be-lost) [![BUY ME A COFFEE](https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-ffffff?logo=buymeacoffee&style=for-the-badge&color=710067&logoColor=ffe071)](https://github.com/sponsors/Fred-Vatin)
