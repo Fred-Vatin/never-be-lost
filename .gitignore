@@ -1,2 +1,4 @@
 node_modules
 *.vsix
+/themes/2026-dark.json
+/themes/dark_modern.json
