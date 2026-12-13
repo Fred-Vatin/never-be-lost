@@ -588,7 +588,7 @@ EEEEEEEEEEEEEEEEEEEEEE   ddddddddd   dddddiiiiiiii         ttttttttttt     ooooo
 		"editorBracketHighlight.foreground5": "#7dce4a",
 		"editorBracketHighlight.foreground6": "#ce4a4a",
 		"editorBracketHighlight.unexpectedBracket.foreground": "#e7e7e7",
-		"editor.foldBackground": "#e5527980", // Accent 50%
+		"editor.foldBackground": "#6b263846", // Accent 50%
 		"editorError.foreground": "#ff3d61",
 		"editorError.border": "#ffffff00", // transparent
 		"editorError.background": "#ffffff00", // transparent
