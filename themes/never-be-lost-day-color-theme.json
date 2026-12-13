@@ -3,7 +3,6 @@
 	"type": "dark",
 	// load token colors (toggle comment and save to apply)
 	"include": "../ressources/tokenColors/tanka-color-theme.json",
-	// "tokenColors": "../ressources/tmTheme/Monocyanide Custom.tmTheme",
 	"semanticHighlighting": true,
 	"semanticTokenColors": {
 		"newOperator": "#d4d4d4",
@@ -228,17 +227,14 @@ S:::::::::::::::SS   cc:::::::::::::::c r:::::r             oo:::::::::::oo l:::
 		"scrollbarSlider.activeBackground": "#be416280", // Background button, selection, menu border
 		"scrollbarSlider.background": "#ffffff26", // white 15%
 		"scrollbarSlider.hoverBackground": "#ffffff38", // white 25%
-		"editorOverviewRuler.background": "#282e33", // black
-		"editorOverviewRuler.border": "#282e33", // black
-		"editorOverviewRuler.findMatchForeground": "#3ff90c",
-		// "editorOverviewRuler.rangeHighlightForeground": "#ff00f2"
-		// "editorOverviewRuler.selectionHighlightForeground": "#00ccffda",
-		"editorOverviewRuler.wordHighlightForeground": "#3ff90c",
-		// "editorOverviewRuler.wordHighlightStrongForeground": "#ff0000",
-		/*
+		"editorOverviewRuler.findMatchForeground": "#3a94bc99",
+		"editorOverviewRuler.modifiedForeground": "#6ab890",
+		"editorOverviewRuler.addedForeground": "#73c991",
+		"editorOverviewRuler.deletedForeground": "#f48771",
+		"editorOverviewRuler.errorForeground": "#f48771",
+		"editorOverviewRuler.warningForeground": "#e5ba7d",
 
-
-                                                 dddddddd
+		/*                                                 dddddddd
 BBBBBBBBBBBBBBBBB                                d::::::d
 B::::::::::::::::B                               d::::::d
 B::::::BBBBBB:::::B                              d::::::d
@@ -439,12 +435,12 @@ MMMMMMMM               MMMMMMMMiiiiiiii nnnnnn    nnnnnniiiiiiiimmmmmm   mmmmmm 
 
 */
 		"minimap.background": "#282e33",
-		"minimap.findMatchHighlight": "#3ff90c", // Highlight flashy
+		"minimap.findMatchHighlight": "#3ff90c84", // Highlight flashy
 		"minimap.errorHighlight": "#ff3953",
 		"minimap.selectionHighlight": "#ff479466", // Highlight flashy 40%
 		"minimap.warningHighlight": "#ffd000",
 		// put the cursor over a keyword to see
-		"minimap.selectionOccurrenceHighlight": "#3ff90c", // Highlight flashy
+		"minimap.selectionOccurrenceHighlight": "#3ff90c84", // Highlight flashy
 		"minimap.foregroundOpacity": "#282e33",
 		"minimapSlider.background": "#ffffff26",
 		"minimapSlider.hoverBackground": "#ffffff38", // white 25%
@@ -739,15 +735,14 @@ MMMMMMMM               MMMMMMMM    eeeeeeeeeeeeee   rrrrrrr                ggggg
                                                                            ggg::::::ggg
                                                                               gggggg
 */
-		"merge.commonContentBackground": "#282828",
+		/* 		"merge.commonContentBackground": "#282828",
 		"merge.commonHeaderBackground": "#383838",
 		"merge.currentContentBackground": "#27403B",
 		"merge.currentHeaderBackground": "#367366",
 		"merge.incomingContentBackground": "#28384B",
-		"merge.incomingHeaderBackground": "#395F8F",
+		"merge.incomingHeaderBackground": "#395F8F", */
+
 		/*
-
-
 PPPPPPPPPPPPPPPPP                                                       lllllll                                           lllllll
 P::::::::::::::::P                                                      l:::::l                                           l:::::l
 P::::::PPPPPP:::::P                                                     l:::::l                                           l:::::l
@@ -1069,7 +1064,7 @@ IIIIIIIIIInnnnnn    nnnnnn          ttttttttttt      eeeeeeeeeeeeee      ggggggg
 		"terminal.ansiWhite": "#CCCCCC",
 		"terminal.ansiYellow": "#ae9019",
 		"terminal.selectionBackground": "#e5527980", // Accent 50%
-		"terminal.findMatchBackground": "#4ec92c",
+		"terminal.findMatchBackground": "#3ff90c84",
 		"terminal.findMatchBorder": "#282e33", // black
 		"terminal.findMatchHighlightBackground": "#3ff90c49",
 		"terminal.findMatchHighlightBorder": "#282e33",
@@ -1209,6 +1204,6 @@ S:::::::::::::::SS n::::n    n::::ni::::::ip::::::::::::::pp   p::::::::::::::pp
 		"editor.snippetTabstopHighlightBorder": "#e55279",
 		"editor.snippetFinalTabstopHighlightBackground": "#282e33",
 		"editor.snippetFinalTabstopHighlightBorder": "#19bdf9",
-		"symbolIcon.snippetForeground": "#ff4794",
+		"symbolIcon.snippetForeground": "#ff4794"
 	}
 }
