@@ -84,7 +84,7 @@ Pull requests are accepted.
 
 ## OpenVSX
 
-I don’t want to create a public email address just to publish to [OpenVSX](https://open-vsx.org/). You are to create a fork and publish this extension there as long as you mention the original repo. Unless you create your own theme based on this one of course.
+I don’t want to create a public email address just to publish to [OpenVSX](https://open-vsx.org/). You are free to create a fork and publish this extension there as long as you mention the original repo. Unless you create your own theme based on this one of course.
 
 ## Support me
 
