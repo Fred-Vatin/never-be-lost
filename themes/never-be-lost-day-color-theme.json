@@ -544,6 +544,8 @@ EEEEEEEEEEEEEEEEEEEEEE   ddddddddd   dddddiiiiiiii         ttttttttttt     ooooo
 		"editorLineNumber.activeForeground": "#f2abbe", // 'Accent even lighter (link)'
 		"editorCursor.background": "#282e33",
 		"editorCursor.foreground": "#ff4794", // Highlight flashy
+		// "editorMultiCursor.primary.foreground": "#ff4794", // Highlight flashy
+		"editorMultiCursor.secondary.foreground": "#b547ff", // Highlight flashy
 		"editor.selectionBackground": "#ff479466", // Highlight flashy 40%
 		"editor.selectionForeground": "#e7e7e7", // foreground
 		"editor.inactiveSelectionBackground": "#ffffff38", // white 25%
