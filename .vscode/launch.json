@@ -9,7 +9,7 @@
 			"name": "Never Be Lost",
 			"type": "extensionHost",
 			"request": "launch",
-			"args": ["--extensionDevelopmentPath=${workspaceFolder}", "--disable-extensions"]
+			"args": ["--extensionDevelopmentPath=${workspaceFolder}"]
 		}
 	]
 }
