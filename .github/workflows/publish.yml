@@ -29,23 +29,22 @@ jobs:
           echo "SHA: ${{ github.sha }}"
           echo "======================================================"
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
         with:
-          node-version: 20
+          bun-version: latest
 
-      - name: Print Node.js & Tooling Environment
+      - name: Print Bun & Tooling Environment
         run: |
           echo "==================== DEBUG NODE ===================="
-          echo "Node version: $(node -v)"
-          echo "NPM version: $(npm -v)"
+          echo "Bun version: $(bun -version)"
           echo "Current directory: $(pwd)"
           echo "===================================================="
 
       - name: Install dependencies
         run: |
-          echo "📦 Installing npm dependencies..."
-          npm ci
+          echo "📦 Installing Bun dependencies..."
+          bun install --frozen-lockfile
 
       - name: Verify Workspace Files
         run: |
@@ -53,27 +52,19 @@ jobs:
           ls -la
           echo "============================================================"
 
-      # 1. Authentification Azure OIDC (Entra ID)
-      - name: Azure Login via OIDC
-        uses: azure/login@v3
-        with:
-          client-id: ${{ secrets.AZURE_CLIENT_ID }}
-          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
-          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
-
-      # 2. Package et Publication directe sans PAT (avec logs verbeux)
+      # Package et Publication directe sans PAT (avec logs verbeux)
       - name: Package and Publish to Visual Studio Marketplace
         run: |
           echo "🚀 Starting extension packaging and publication..."
-          npx @vscode/vsce publish --azure-credential --verbose
+          bunx @vscode/vsce@latest publish --oidc
 
-      # 3. Diagnostic complémentaire en cas d'échec
+      # Diagnostic complémentaire en cas d'échec
       - name: Diagnostic on Failure
         if: failure()
         run: |
           echo "❌ ==================== PUBLICATION FAILED ===================="
           echo "Checking CLI version:"
-          npx @vscode/vsce --version
+          bunx @vscode/vsce --version
           echo "Checking package.json basic validation:"
-          node -e "const pkg = require('./package.json'); console.log('Publisher:', pkg.publisher, '| Name:', pkg.name, '| Version:', pkg.version);"
+          bun -p "JSON.stringify(require('./package.json'), ['publisher', 'name', 'version'])"
           echo "=============================================================="
