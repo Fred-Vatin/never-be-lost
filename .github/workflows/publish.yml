@@ -1,10 +1,7 @@
 name: Publish extension to Marketplace
 
 on:
-  release:
-    types:
-      - published
-  workflow_dispatch:
+  workflow_dispatch: # allow manual run
 
 # Autorise la génération du jeton OIDC pour Microsoft Entra ID
 permissions:
