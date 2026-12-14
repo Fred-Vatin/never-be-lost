@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.5.0](https://github.com/Fred-Vatin/never-be-lost/compare/v0.4.0...v0.5.0) (2026-12-14)
+
+
+### 🚀 Features
+
+* add experimental modern UI support ([0634b2f](https://github.com/Fred-Vatin/never-be-lost/commit/0634b2f1dd0a0286ae43638dcb8a392f4bf02114))
+* better multi cursor support ([ecaffea](https://github.com/Fred-Vatin/never-be-lost/commit/ecaffeaff2f466b158f4e2c1aac978d094c5cf5b))
+
+
+### 📚 Documentation
+
+* update README for clarity and add OpenVSX section ([eefaeb1](https://github.com/Fred-Vatin/never-be-lost/commit/eefaeb1eb59de1b9cd139a6c70d64e54061b4c9c))
+
+
+### 🐞 Bug Fixes
+
+* all warning in linter related to opaque color ([55b1a26](https://github.com/Fred-Vatin/never-be-lost/commit/55b1a2659403ae81b4a9a2b500bf7321a1a45417))
+* editor.foldBackground was too flashy ([4013e51](https://github.com/Fred-Vatin/never-be-lost/commit/4013e51343ee85dcb3c0c0369e545c1366d10c38))
+* update launch configuration name and adjust theme paths in package.json ([0d25d93](https://github.com/Fred-Vatin/never-be-lost/commit/0d25d932a0bbe5a54bc90203f5ec9401742773f5))
+
 ## [0.4.0](https://github.com/Fred-Vatin/never-be-lost/compare/v0.3.13...v0.4.0) (2024-08-25)
 
 
