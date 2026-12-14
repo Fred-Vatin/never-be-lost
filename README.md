@@ -1,4 +1,7 @@
-# NEVER BE LOST • theme for VS CODE
+<div align="center">
+  <img src="ressources/icon.png" alt="Logo Never Be Lost" width="128">
+  <h1>NEVER BE LOST • theme for VS CODE</h1>
+</div> 
 
 [Never be Lost](https://github.com/Fred-Vatin/never-be-lost) © 2023 by [Fred Vatin](https://github.com/Fred-Vatin) is licensed under [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1)
 
@@ -45,6 +48,9 @@ With [shell commands](https://code.visualstudio.com/docs/editor/command-line) in
 `$ code --install-extension Fred-Vatin.never-be-lost`
 
 ## Override this theme
+
+> [!IMPORTANT]
+> I strongly suggest that you disable `modern UI` option in VS Code settings until their modern UI is aligned to [Editor Groups & Tabs](https://code.visualstudio.com/api/references/theme-color#editor-groups-tabs) color properties. Check this [issue](https://github.com/microsoft/vscode/issues/334285#issuecomment-7692269813)
 
 You can customize this theme or any other one.
 
