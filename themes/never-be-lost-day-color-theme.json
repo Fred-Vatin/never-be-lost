@@ -488,7 +488,10 @@ EEEEEEEEEEEEEEEEEEEEEE   ddddddddd   dddddiiiiiiii         ttttttttttt     ooooo
 		"editorGroup.dropIntoPromptBorder": "#282e33",
 		"tab.border": "#282e33",
 		"tab.activeBackground": "#e5527980", // accent 50%
+		"modernTab.activeBackground": "#e5527980", // accent 50%
 		"tab.activeForeground": "#e7e7e7", // foreground
+		"modernTab.activeForeground": "#e7e7e7", // foreground
+		"modernEditorTab.activeForeground": "#e7e7e7", // foreground
 		"tab.activeBorder": "#ffffff00", // transparent
 		"tab.activeBorderTop": "#ffffff00", // transparent
 		"tab.unfocusedActiveBackground": "#262b31", // Background menu, widget
@@ -499,10 +502,15 @@ EEEEEEEEEEEEEEEEEEEEEE   ddddddddd   dddddiiiiiiii         ttttttttttt     ooooo
 		"tab.unfocusedInactiveForeground": "#ffffff7d", // white 50%
 		"tab.lastPinnedBorder": "#e55279", // accent
 		"tab.inactiveBackground": "#1e2224", // Editor background
+		"modernEditorTab.inactiveBackground": "#1e2224", // Editor background
 		"tab.inactiveForeground": "#e7e7e7", // foreground
 		"tab.unfocusedHoverBackground": "#be416280", // Background button, selection, menu border
 		"tab.hoverBackground": "#be416280", // Background button, selection, menu border
+		"modernTab.hoverBackground": "#be416280", // Background button, selection, menu border
+		"modernEditorTab.hoverBackground": "#be416280", // Background button, selection, menu border
 		"tab.hoverForeground": "#e7e7e7", // foreground
+		"modernTab.hoverForeground": "#e7e7e7", // foreground
+		"modernEditorTab.hoverForeground": "#e7e7e7", // foreground
 		"tab.unfocusedHoverForeground": "#e7e7e7", // foreground
 		"tab.hoverBorder": "#f2abbe", // Accent even lighter (link)
 		"tab.unfocusedHoverBorder": "#f2abbe", // Accent even lighter (link)
@@ -529,6 +537,7 @@ E::::::::::::::::::::E  d:::::::::ddd::::di::::::i       tt:::::::::::tt oo:::::
 EEEEEEEEEEEEEEEEEEEEEE   ddddddddd   dddddiiiiiiii         ttttttttttt     ooooooooooo    rrrrrrr                     cccccccccccccccc   ooooooooooo   llllllll   ooooooooooo    rrrrrrr              sssssssssss
 
 */
+		"editor.border": "#e5527980",
 		"editor.background": "#1e2224", // Editor background
 		"editor.foreground": "#e7e7e7", // foreground
 		"editorLineNumber.foreground": "#ffffff4d", // white 35%
@@ -557,6 +566,7 @@ EEEEEEEEEEEEEEEEEEEEEE   ddddddddd   dddddiiiiiiii         ttttttttttt     ooooo
 		"searchEditor.findMatchBorder": "#3ff90c", // green
 		"editor.hoverHighlightBackground": "#e5527980", // Accent 50%
 		"editor.lineHighlightBackground": "#ffffff14", // White 10%
+		"editor.inactiveLineHighlightBackground": "#ffffff03",
 		"editor.lineHighlightBorder": "#ffffff14", // White 10%
 		"editorUnicodeHighlight.border": "#ffae0055",
 		"editorUnicodeHighlight.background": "#ffffff00", // transparent
